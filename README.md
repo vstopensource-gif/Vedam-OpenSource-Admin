@@ -2,7 +2,6 @@
 
 A comprehensive admin dashboard for managing members, forms, analytics, and GitHub integration for the Vedam Open Source organization.
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/YOUR_SITE_ID/deploy-status)](https://app.netlify.com/sites/YOUR_SITE_NAME/deploys)
 
 ## Features
 
