@@ -20,7 +20,7 @@ jobs:
       deployments: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       
       - name: Post Initial Comment and Wait for Preview URL
         if: github.event_name == 'pull_request' || github.event_name == 'pull_request_target'
